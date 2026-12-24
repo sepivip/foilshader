@@ -29,7 +29,7 @@
     "@types/three": "^0.183.0",
     "typescript": "^5.7.0",
     "vite": "^6.0.0",
-    "vite-plugin-dts": "^4.3.0"
+    "vite-plugin-dts": "^5.1.2"
   },
   "license": "MIT",
   "keywords": ["threejs", "holographic", "foil", "shader", "diffraction", "webgpu", "tsl"]
